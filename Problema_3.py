@@ -29,6 +29,6 @@ for articulo in inventario:
     cantidad = calcular_reabastecimiento(stock_actual, stock_minimo)
 
     print("Articulo:", nombre)
-    print("cantidad a solicionar:", cantidad)
+    print("cantidad a solicitar:", cantidad)
 
 print("--------------------------------")
